@@ -1,0 +1,10 @@
+{
+  "name": "mi-hub-de-vida",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Mi Hub de Vida 2027 con sincronización en Netlify",
+  "dependencies": {
+    "@netlify/blobs": "^11.1.0"
+  }
+}
